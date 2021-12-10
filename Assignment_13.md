@@ -1,0 +1,12 @@
+Assignment 13:
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20code1.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20code2.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output1.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output2.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output3.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output4%2B.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output5.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output6.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output7.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output8.png)
+![](https://github.com/Ad5fh/101L_002L/blob/main/Results/Testing%20output%20global.png)
